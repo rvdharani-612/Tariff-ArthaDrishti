@@ -1,0 +1,6 @@
+{
+  "name": "Tariff-ArthaDrishti",
+  "description": "Smarter Tariff Decisions for a Balanced India — Agentic AI-powered economic intelligence and tariff policy decision-support platform combining deterministic economic engines with structured multi-agent policy debate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
