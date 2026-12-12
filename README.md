@@ -3,10 +3,6 @@
 > **Smarter Tariff Decisions for a Balanced India**  
 > *An Agentic AI-Powered Economic Intelligence and Import Tariff Decision Support System*
 
-[![Track](https://img.shields.io/badge/Track-Agentic%20AI%20%C3%97%20TrueFoundry-4f46e5)]()
-[![Domain](https://img.shields.io/badge/Domain-AI%20%E2%80%A2%20AgriTech%20%E2%80%A2%20GovTech-0ea5e9)]()
-[![Event](https://img.shields.io/badge/Code%20Relay%205.0-IIT%20Bhubaneswar-7c3aed)]()
-
 > *"Simulating the impact of import tariff policies before they affect farmers, consumers, and the Indian economy."*
 
 ---
