@@ -28,7 +28,9 @@ India meets **56.25%** of its edible-oil demand through imports (**15.66 MT** im
 4. **Decide:** Presents evidence-backed policy recommendations, minority opinions, and Black Swan stress-test results for **Human-in-the-Loop** approval and audit-trail logging.
 
 ---
-
+## Architecture
+<img width="1536" height="1024" alt="Tariff-ArthaDrishti" src="https://github.com/user-attachments/assets/15fc89a3-1b6e-4826-8d95-c7ae63471e42" />
+---
 ## Five Specialised Policy Agents
 
 | Agent | Mandate | Key Focus Areas |
